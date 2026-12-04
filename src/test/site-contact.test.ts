@@ -2,6 +2,16 @@ import { describe, expect, it } from "vitest";
 
 import { FAQS, SITE } from "@/lib/site";
 
+describe("Doctor credentials", () => {
+  it("uses professional license 7327127", () => {
+    expect(SITE.professionalLicense).toBe("7327127");
+  });
+
+  it("uses specialist license 12449147", () => {
+    expect(SITE.specialistLicense).toBe("12449147");
+  });
+});
+
 // The contact number is a business fact the doctor set: 2311381947.
 describe("Contact number", () => {
   it("uses 2311381947 for calls, display and WhatsApp", () => {

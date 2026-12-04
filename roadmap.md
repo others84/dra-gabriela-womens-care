@@ -1,5 +1,11 @@
 # Solicitud de cita en Contacto
 
+# Formación en Sobre mí y nombre en la cabecera
+
+- [x] Actualizar la descripción de formación y ambas cédulas.
+- [x] Eliminar la cruz junto al nombre en todas las pestañas.
+- [x] Comprobar los cambios y guardar en Git.
+
 - [x] Agregar el formulario junto al mapa con validación clara.
 - [x] Guardar cada solicitud de forma privada en Lovable Cloud.
 - [x] Probar el envío, confirmar el registro y eliminar únicamente la solicitud de prueba.

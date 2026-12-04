@@ -8,6 +8,8 @@ import planificacion from "@/assets/planificacion.avif";
 
 export const SITE = {
   doctor: "Dra. Blanca Gabriela Puig Morales",
+  professionalLicense: "7327127",
+  specialistLicense: "12449147",
   clinic: "Clínica de la Mujer",
   specialty: "Ginecología y Obstetricia",
   city: "Teziutlán, Puebla",
