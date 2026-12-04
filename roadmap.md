@@ -4,3 +4,10 @@
 - [x] Guardar cada solicitud de forma privada en Lovable Cloud.
 - [x] Probar el envío, confirmar el registro y eliminar únicamente la solicitud de prueba.
 - [x] Verificar la página y guardar los cambios en Git.
+
+# Actualización del formulario y nombre
+
+- [x] Quitar fecha preferida y limitar mensaje a 500 caracteres.
+- [x] Actualizar encabezado y descripción del formulario.
+- [x] Cambiar el nombre completo en todo el sitio y logotipo.
+- [x] Probar el formulario y revisar el sitio antes de guardar en Git.

@@ -9,7 +9,7 @@ export const Route = createFileRoute("/contacto")({
     meta: [
       { title: "Contacto y ubicación | Ginecóloga en Teziutlán" },
       { name: "description", content: "Agenda tu cita: Calle Miguel Hidalgo 410-3, Edificio CEMS, Col. Centro, Teziutlán, Puebla, CP 73800. Tel. 231 138 1947." },
-      { property: "og:title", content: "Contacto | Dra. Gabriela Puig Morales" },
+      { property: "og:title", content: "Contacto | Dra. Blanca Gabriela Puig Morales" },
       { property: "og:description", content: "Ubicación, teléfono y WhatsApp para agendar tu cita en Teziutlán." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -35,11 +35,10 @@ function Contacto() {
         <div className="mx-auto max-w-4xl px-5 py-14">
           <div className="mb-8 text-center">
             <h2 id="appointment-request-title" className="text-3xl md:text-4xl">
-              Solicita una cita
+              ¿NECESITAS MÁS INFORMACIÓN?
             </h2>
             <p className="mx-auto mt-3 max-w-2xl text-muted-foreground">
-              Comparte tus datos y tus preferencias. El consultorio se comunicará contigo para
-              confirmar disponibilidad, fecha y horario.
+              COMPARTE TUS DATOS Y PREFERENCIAS. NOS COMUNICAREMOS CONTIGO
             </p>
           </div>
           <AppointmentRequestForm />

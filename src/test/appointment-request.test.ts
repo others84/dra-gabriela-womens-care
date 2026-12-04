@@ -7,7 +7,6 @@ const validRequest = {
   email: "maria@example.com",
   phone: "231 138 1947",
   service: "Papanicolau",
-  preferredDate: "2026-12-10",
   message: "Prefiero una cita por la mañana.",
 };
 
@@ -37,10 +36,20 @@ describe("Appointment request validation", () => {
     expect(appointmentRequestSchema.parse(validRequest)).toEqual(validRequest);
   });
 
-  it("rejects messages longer than 1000 characters", () => {
+  it("accepts a message of exactly 500 characters", () => {
+    const result = appointmentRequestSchema.parse({ ...validRequest, message: "a".repeat(500) });
+    expect(result.message).toHaveLength(500);
+  });
+
+  it("does not retain a preferred date in requests", () => {
+    const result = appointmentRequestSchema.parse({ ...validRequest, preferredDate: "2026-12-10" });
+    expect(result).not.toHaveProperty("preferredDate");
+  });
+
+  it("rejects messages longer than 500 characters", () => {
     const result = appointmentRequestSchema.safeParse({
       ...validRequest,
-      message: "a".repeat(1001),
+      message: "a".repeat(501),
     });
 
     expect(result.success).toBe(false);

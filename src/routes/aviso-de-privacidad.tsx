@@ -5,10 +5,12 @@ import { SITE } from "@/lib/site";
 export const Route = createFileRoute("/aviso-de-privacidad")({
   head: () => ({
     meta: [
-      { title: "Aviso de Privacidad | Dra. Gabriela Puig Morales" },
-      { name: "description", content: "Aviso de privacidad del consultorio de la Dra. Gabriela Puig Morales conforme a la LFPDPPP." },
-      { property: "og:title", content: "Aviso de Privacidad | Dra. Gabriela Puig Morales" },
+      { title: "Aviso de Privacidad | Dra. Blanca Gabriela Puig Morales" },
+      { name: "description", content: "Aviso de privacidad del consultorio de la Dra. Blanca Gabriela Puig Morales conforme a la LFPDPPP." },
+      { property: "og:title", content: "Aviso de Privacidad | Dra. Blanca Gabriela Puig Morales" },
       { property: "og:description", content: "Cómo protegemos tus datos personales." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Aviso,

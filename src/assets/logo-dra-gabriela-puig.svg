@@ -32,8 +32,8 @@
   <circle cx="520" cy="300" r="6" fill="url(#lineGrad)"/>
 
   <!-- Texto superior -->
-  <text font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="2.5" fill="url(#lineGrad)">
-    <textPath href="#topArc" startOffset="50%" text-anchor="middle">DRA. GABRIELA PUIG MORALES</textPath>
+  <text font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="0" fill="url(#lineGrad)">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">Dra. Blanca Gabriela Puig Morales</textPath>
   </text>
 
   <!-- Texto inferior, mas pegado al borde -->

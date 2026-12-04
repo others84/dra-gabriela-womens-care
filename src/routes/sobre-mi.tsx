@@ -6,10 +6,14 @@ import { SITE } from "@/lib/site";
 export const Route = createFileRoute("/sobre-mi")({
   head: () => ({
     meta: [
-      { title: "Sobre mí | Dra. Gabriela Puig Morales, ginecóloga en Teziutlán" },
-      { name: "description", content: "Conoce a la Dra. Gabriela Puig Morales, ginecoobstetra formada en la BUAP con alta especialización en Costa Rica." },
-      { property: "og:title", content: "Sobre la Dra. Gabriela Puig Morales" },
+      { title: "Sobre mí | Dra. Blanca Gabriela Puig Morales, ginecóloga en Teziutlán" },
+      { name: "description", content: "Conoce a la Dra. Blanca Gabriela Puig Morales, ginecoobstetra formada en la BUAP con alta especialización en Costa Rica." },
+      { property: "og:title", content: "Sobre la Dra. Blanca Gabriela Puig Morales" },
       { property: "og:description", content: "Ginecóloga y obstetra dedicada al cuidado integral de la mujer en Teziutlán, Puebla." },
+      { property: "og:image", content: doctora.url },
+      { name: "twitter:image", content: doctora.url },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: SobreMi,

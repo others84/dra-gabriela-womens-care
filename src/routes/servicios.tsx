@@ -8,8 +8,10 @@ export const Route = createFileRoute("/servicios")({
     meta: [
       { title: "Servicios de ginecología y obstetricia en Teziutlán | Dra. Puig" },
       { name: "description", content: "Control prenatal, Papanicolau, colposcopía, menopausia, partos, cesáreas, histerectomías, histeroscopias y planificación familiar." },
-      { property: "og:title", content: "Servicios | Dra. Gabriela Puig Morales" },
+      { property: "og:title", content: "Servicios | Dra. Blanca Gabriela Puig Morales" },
       { property: "og:description", content: "Servicios de ginecología y obstetricia en Teziutlán, Puebla." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Servicios,

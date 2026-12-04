@@ -79,9 +79,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Dra. Gabriela Puig Morales | Ginecología y Obstetricia" },
+      { title: "Dra. Blanca Gabriela Puig Morales | Ginecología y Obstetricia" },
       { name: "description", content: "Ginecóloga y obstetra en Teziutlán, Puebla." },
-      { name: "author", content: "Dra. Gabriela Puig Morales" },
+      { name: "author", content: "Dra. Blanca Gabriela Puig Morales" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

@@ -21,14 +21,7 @@ export const appointmentRequestSchema = z.object({
       "Escribe un teléfono válido o deja el campo vacío.",
     ),
   service: z.string().trim().max(100, "El servicio debe tener menos de 100 caracteres."),
-  preferredDate: z
-    .string()
-    .trim()
-    .refine(
-      (value) => value === "" || /^\d{4}-\d{2}-\d{2}$/.test(value),
-      "Selecciona una fecha válida.",
-    ),
-  message: z.string().trim().max(1000, "El mensaje debe tener menos de 1000 caracteres."),
+  message: z.string().trim().max(500, "El mensaje no debe superar los 500 caracteres."),
 });
 
 export type AppointmentRequestInput = z.infer<typeof appointmentRequestSchema>;

@@ -37,7 +37,6 @@ export const submitAppointmentRequest = createServerFn({ method: "POST" })
       email: data.email,
       phone: data.phone || null,
       service: data.service || null,
-      preferred_date: data.preferredDate || null,
       message: data.message || null,
     });
 

@@ -23,8 +23,8 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
             alt={`${SITE.doctor} — ${SITE.specialty}`}
             className="size-14 rounded-full object-cover ring-2 ring-hero-foreground/25 md:size-20"
           />
-          <span className="font-display text-lg italic leading-tight text-hero-foreground md:text-2xl">
-            Dra. Gabriela Puig<span className="text-accent">+</span>
+          <span className="max-w-[210px] font-display text-base italic leading-tight text-hero-foreground md:max-w-[240px] md:text-lg lg:max-w-[180px] xl:max-w-[240px]">
+            {SITE.doctor}<span className="text-accent">+</span>
           </span>
         </Link>
         <nav className="hidden gap-2 lg:flex" aria-label="Principal">

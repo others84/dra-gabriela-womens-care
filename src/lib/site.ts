@@ -7,7 +7,7 @@ import papanicolau from "@/assets/papnicolau.avif";
 import planificacion from "@/assets/planificacion.avif";
 
 export const SITE = {
-  doctor: "Dra. Gabriela Puig Morales",
+  doctor: "Dra. Blanca Gabriela Puig Morales",
   clinic: "Clínica de la Mujer",
   specialty: "Ginecología y Obstetricia",
   city: "Teziutlán, Puebla",

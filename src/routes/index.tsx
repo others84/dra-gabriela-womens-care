@@ -8,10 +8,12 @@ import { SERVICES, SITE } from "@/lib/site";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Ginecóloga en Teziutlán | Dra. Gabriela Puig Morales" },
+      { title: "Ginecóloga en Teziutlán | Dra. Blanca Gabriela Puig Morales" },
       { name: "description", content: "Atención ginecológica y obstétrica en Teziutlán, Puebla: control prenatal, partos, Papanicolau, menopausia y planificación familiar." },
-      { property: "og:title", content: "Ginecóloga en Teziutlán | Dra. Gabriela Puig Morales" },
+      { property: "og:title", content: "Ginecóloga en Teziutlán | Dra. Blanca Gabriela Puig Morales" },
       { property: "og:description", content: "Cuidado profesional, cálido y accesible para la salud de la mujer en todas sus etapas." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Index,

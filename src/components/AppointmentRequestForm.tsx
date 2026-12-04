@@ -11,6 +11,7 @@ import {
   type AppointmentRequestInput,
 } from "@/lib/appointment-request";
 import { SERVICES } from "@/lib/site";
+import { Button } from "@/components/ui/button";
 
 const inputClass =
   "mt-2 w-full rounded-lg border border-input bg-background px-4 py-3 text-foreground outline-none transition placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-ring/20";
@@ -39,7 +40,6 @@ export function AppointmentRequestForm() {
       email: "",
       phone: "",
       service: "",
-      preferredDate: "",
       message: "",
     },
   });
@@ -129,28 +129,13 @@ export function AppointmentRequestForm() {
         </div>
 
         <div className="md:col-span-2">
-          <label htmlFor="appointment-date" className="font-semibold">
-            Fecha preferida
-          </label>
-          <input
-            id="appointment-date"
-            type="date"
-            className={inputClass}
-            aria-invalid={Boolean(errors.preferredDate)}
-            aria-describedby={errors.preferredDate ? "appointment-date-error" : undefined}
-            {...register("preferredDate")}
-          />
-          <FieldError id="appointment-date-error" message={errors.preferredDate?.message} />
-        </div>
-
-        <div className="md:col-span-2">
           <label htmlFor="appointment-message" className="font-semibold">
             Mensaje
           </label>
           <textarea
             id="appointment-message"
             rows={4}
-            maxLength={1000}
+            maxLength={500}
             placeholder="Cuéntanos brevemente el motivo de tu consulta o indica un horario de preferencia."
             className={`${inputClass} resize-y`}
             aria-invalid={Boolean(errors.message)}
@@ -169,14 +154,14 @@ export function AppointmentRequestForm() {
         .
       </p>
 
-      <button
+      <Button
         type="submit"
         disabled={isSubmitting}
-        className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-8 py-3.5 text-lg font-semibold text-primary-foreground shadow-md transition hover:bg-primary/85 disabled:cursor-not-allowed disabled:opacity-60"
+        className="mt-6 h-auto inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-8 py-3.5 text-lg font-semibold text-primary-foreground shadow-md transition hover:bg-primary/85 disabled:cursor-not-allowed disabled:opacity-60"
       >
         <Send className="size-5" aria-hidden="true" />
         {isSubmitting ? "Enviando solicitud…" : "Enviar solicitud"}
-      </button>
+      </Button>
 
       {status === "success" && (
         <div
