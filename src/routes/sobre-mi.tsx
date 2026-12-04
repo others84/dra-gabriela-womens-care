@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import doctora from "@/assets/doctora-gabriela-consultorio.jpeg.asset.json";
+import doctora from "@/assets/doctora-sobre-mi-consultorio.jpeg.asset.json";
 import { PageHero } from "@/components/SiteLayout";
 import { SITE } from "@/lib/site";
 
@@ -10,8 +10,6 @@ export const Route = createFileRoute("/sobre-mi")({
       { name: "description", content: "Conoce a la Dra. Blanca Gabriela Puig Morales, médico cirujano y partera con especialidad en ginecología y obstetricia por la BUAP." },
       { property: "og:title", content: "Sobre la Dra. Blanca Gabriela Puig Morales" },
       { property: "og:description", content: "Ginecóloga y obstetra dedicada al cuidado integral de la mujer en Teziutlán, Puebla." },
-      { property: "og:image", content: doctora.url },
-      { name: "twitter:image", content: doctora.url },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
