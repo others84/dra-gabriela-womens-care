@@ -1,5 +1,11 @@
 # Solicitud de cita en Contacto
 
+# Letra del nombre y textos del formulario
+
+- [x] Igualar la letra del nombre a las descripciones, sin cursiva ni negrita.
+- [x] Poner el encabezado y la descripción en minúsculas y sustituir el punto por «y».
+- [x] Revisar los cambios y guardar en Git.
+
 # Formación en Sobre mí y nombre en la cabecera
 
 - [x] Actualizar la descripción de formación y ambas cédulas.

@@ -23,7 +23,7 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
             alt={`${SITE.doctor} — ${SITE.specialty}`}
             className="size-14 rounded-full object-cover ring-2 ring-hero-foreground/25 md:size-20"
           />
-          <span className="max-w-[210px] text-left font-display text-base italic leading-tight text-hero-foreground md:max-w-[240px] md:text-lg lg:max-w-[180px] xl:max-w-[240px]">
+          <span className="max-w-[210px] text-left font-display text-base font-normal leading-tight text-hero-foreground md:max-w-[240px] md:text-lg lg:max-w-[180px] xl:max-w-[240px]">
             {SITE.doctor}
           </span>
         </Link>
