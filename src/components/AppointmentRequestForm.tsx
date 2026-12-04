@@ -156,8 +156,9 @@ export function AppointmentRequestForm() {
 
       <Button
         type="submit"
+        variant="request"
         disabled={isSubmitting}
-        className="mt-6 h-auto inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-8 py-3.5 text-lg font-semibold text-primary-foreground shadow-md transition hover:bg-primary/85 disabled:cursor-not-allowed disabled:opacity-60"
+        className="mt-6 h-auto inline-flex w-full items-center justify-center gap-2 rounded-full px-8 py-3.5 text-lg font-semibold shadow-md transition disabled:cursor-not-allowed disabled:opacity-60"
       >
         <Send className="size-5" aria-hidden="true" />
         {isSubmitting ? "Enviando solicitud…" : "Enviar solicitud"}

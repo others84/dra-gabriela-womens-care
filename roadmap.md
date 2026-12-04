@@ -11,3 +11,10 @@
 - [x] Actualizar encabezado y descripción del formulario.
 - [x] Cambiar el nombre completo en todo el sitio y logotipo.
 - [x] Probar el formulario y revisar el sitio antes de guardar en Git.
+
+# Botón, nombre y correo de solicitudes
+
+- [x] Cambiar únicamente el botón Enviar solicitud a morado.
+- [x] Alinear a la izquierda el nombre junto al logo en todas las páginas.
+- [ ] Enviar avisos a Ventas@sgcopuebla.com.mx: pendiente de verificar un dominio de correo y habilitar el envío.
+- [x] Verificar los cambios visuales y guardar en Git.
