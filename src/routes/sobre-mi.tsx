@@ -26,7 +26,7 @@ function SobreMi() {
         <div>
           <h2 className="text-4xl">{SITE.doctor}</h2>
           <p className="mt-2 font-display text-lg text-primary">Obstetra y Ginecóloga</p>
-          <p className="mt-5 text-lg">Cursé la carrera de médico cirujano y partera en la Benemérita Universidad Autónoma de Puebla, donde también realicé mi formación y especialidad en ginecología y obstetricia. Mi cédula de especialista es {SITE.specialistLicense}.</p>
+          <p className="mt-5 text-lg">Cursé la carrera de médico cirujano y partera en la Benemérita Universidad Autónoma de Puebla, donde también realicé mi formación y especialidad en ginecología y obstetricia.</p>
           <div className="mt-6 rounded-lg bg-muted p-6">
             <h3 className="font-display text-xl font-bold">Especialidades principales</h3>
             <ul className="mt-3 list-disc space-y-1 pl-5">
@@ -37,7 +37,7 @@ function SobreMi() {
               <li>Planificación Familiar</li>
             </ul>
           </div>
-          <p className="mt-5 text-sm text-muted-foreground">Cédula profesional: {SITE.professionalLicense}</p>
+          <p className="mt-5 text-center text-2xl text-muted-foreground">Cédula profesional: {SITE.professionalLicense}</p>
         </div>
       </section>
     </>
