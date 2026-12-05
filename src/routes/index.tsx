@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Baby, HeartPulse, Microscope, Flower2 } from "lucide-react";
 import inicio from "@/assets/inicio.avif";
-import doctora from "@/assets/doctora-gabriela-consultorio.jpeg.asset.json";
+import doctora from "@/assets/doctora-gabriela-consultorio.jpeg";
 import { SiteHeader, CtaButton } from "@/components/SiteLayout";
 import { SERVICES, SITE } from "@/lib/site";
 
@@ -57,7 +57,7 @@ function Index() {
           <p className="mt-4 text-muted-foreground">Atención oportuna para pacientes de Teziutlán y comunidades vecinas, en un ambiente cálido y de confianza.</p>
           <div className="mt-7"><Link to="/sobre-mi" className="inline-flex rounded-full bg-primary px-9 py-4 text-lg text-primary-foreground hover:bg-primary/85">Conóceme</Link></div>
         </div>
-        <img src={doctora.url} alt={`${SITE.doctor} en su consultorio`} className="mx-auto max-h-[460px] max-w-full rounded-lg object-contain" />
+        <img src={doctora} alt={`${SITE.doctor} en su consultorio`} className="mx-auto max-h-[460px] max-w-full rounded-lg object-contain" />
       </section>
 
       <section className="border-y-[14px] border-muted bg-background">

@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import doctora from "@/assets/doctora-sobre-mi-consultorio.jpeg.asset.json";
+import doctora from "@/assets/doctora-sobre-mi-consultorio.jpeg";
 import { PageHero } from "@/components/SiteLayout";
 import { SITE } from "@/lib/site";
 
@@ -22,7 +22,7 @@ function SobreMi() {
     <>
       <PageHero title="Sobre mí" subtitle="Médica especialista dedicada al cuidado integral de la mujer" />
       <section className="mx-auto grid max-w-6xl items-start gap-10 px-5 py-14 md:grid-cols-2">
-        <img src={doctora.url} alt={`${SITE.doctor} en su consultorio`} className="w-full rounded-lg object-cover shadow-lg" />
+        <img src={doctora} alt={`${SITE.doctor} en su consultorio`} className="w-full rounded-lg object-cover shadow-lg" />
         <div>
           <h2 className="text-4xl">{SITE.doctor}</h2>
           <p className="mt-2 font-display text-lg text-primary">Obstetra y Ginecóloga</p>

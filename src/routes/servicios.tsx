@@ -2,12 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Stethoscope } from "lucide-react";
 import { PageHero } from "@/components/SiteLayout";
 import { SERVICES, SITE } from "@/lib/site";
-import colposcopia from "@/assets/colposcopia-consultorio.jpg.asset.json";
-import histeroscopia from "@/assets/histeroscopia-procedimiento.jpg.asset.json";
+import colposcopia from "@/assets/colposcopia-consultorio.webp";
+import histeroscopia from "@/assets/histeroscopia-procedimiento.webp";
 
 const serviceImages: Record<string, string> = {
-  colposcopia: colposcopia.url,
-  histeroscopias: histeroscopia.url,
+  colposcopia: colposcopia,
+  histeroscopias: histeroscopia,
 };
 
 export const Route = createFileRoute("/servicios")({
