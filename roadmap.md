@@ -28,5 +28,11 @@
 
 - [x] Cambiar únicamente el botón Enviar solicitud a morado.
 - [x] Alinear a la izquierda el nombre junto al logo en todas las páginas.
-- [ ] Enviar avisos a Ventas@sgcopuebla.com.mx: pendiente de verificar un dominio de correo y habilitar el envío.
+- [ ] Confirmar la entrega a Ventas@sgcopuebla.com.mx en el VPS: requiere las credenciales SMTP del proveedor y desplegar el servicio local.
 - [x] Verificar los cambios visuales y guardar en Git.
+
+# Envío de correo en VPS
+
+- [x] Añadir aviso SMTP después de guardar la solicitud, sin exponer credenciales.
+- [x] Preparar configuración e instrucciones para el VPS.
+- [x] Probar el envío interno y el formulario y guardar los cambios en Git.

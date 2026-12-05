@@ -7,6 +7,7 @@ import type { Database } from "@/integrations/supabase/types";
 export const submitAppointmentRequest = createServerFn({ method: "POST" })
   .inputValidator((input: unknown) => appointmentRequestSchema.parse(input))
   .handler(async ({ data }) => {
+    const id = crypto.randomUUID();
     const supabaseUrl = process.env["SUPABASE_URL"] ?? process.env["VITE_SUPABASE_URL"];
     const publishableKey =
       process.env["SUPABASE_PUBLISHABLE_KEY"] ?? process.env["VITE_SUPABASE_PUBLISHABLE_KEY"];
@@ -33,6 +34,7 @@ export const submitAppointmentRequest = createServerFn({ method: "POST" })
     });
 
     const { error } = await supabase.from("appointment_requests").insert({
+      id,
       full_name: data.fullName,
       email: data.email,
       phone: data.phone || null,
@@ -45,5 +47,11 @@ export const submitAppointmentRequest = createServerFn({ method: "POST" })
       throw new Error("No pudimos guardar la solicitud de cita.");
     }
 
-    return { ok: true };
+    // A delivery failure must not discard the saved request or invite duplicates.
+    const { notifyAppointmentOwner } = await import('./appointment-email.server');
+    const emailStatus = await notifyAppointmentOwner(id, data);
+    if (emailStatus !== 'sent') {
+      console.warn('Solicitud guardada; aviso por correo pendiente:', emailStatus);
+    }
+    return { ok: true, emailStatus };
   });
