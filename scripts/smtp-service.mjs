@@ -84,7 +84,12 @@ export function smtpConfig(env) {
   } };
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+// PM2 loads this file through its own launcher, so argv[1] is not this script there.
+export function isEntryPoint(moduleUrl, argvPath, pm2Path) {
+  return [argvPath, pm2Path].some((path) => Boolean(path) && pathToFileURL(path).href === moduleUrl);
+}
+
+if (isEntryPoint(import.meta.url, process.argv[1], process.env.pm_exec_path)) {
   const { from, options } = smtpConfig(process.env);
   const port = Number(process.env.SMTP_RELAY_PORT || '3103');
   if (!Number.isInteger(port) || port < 1024 || port > 65535) throw new Error('Puerto de correo inválido.');

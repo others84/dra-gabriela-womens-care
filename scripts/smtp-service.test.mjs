@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { createSmtpService, smtpConfig, OWNER_EMAIL } from './smtp-service.mjs';
+import { createSmtpService, smtpConfig, OWNER_EMAIL, isEntryPoint } from './smtp-service.mjs';
 
 const data = {
   id: 'd1047b90-bba4-4e77-8f04-6386f1518555',
@@ -52,4 +52,11 @@ test('SMTP requires verified TLS on ports 465 and 587', () => {
   assert.equal(smtpConfig({ ...env, SMTP_PORT: '587' }).options.requireTLS, true);
   assert.equal(smtpConfig(env).options.tls.rejectUnauthorized, true);
   assert.throws(() => smtpConfig({ ...env, SMTP_PORT: '25' }));
+});
+test('arranca también cuando PM2 lo carga con su propio lanzador', () => {
+  const url = 'file:///var/www/dra/scripts/smtp-service.mjs';
+  const launcher = '/usr/lib/node_modules/pm2/lib/ProcessContainerFork.js';
+  assert.equal(isEntryPoint(url, launcher, '/var/www/dra/scripts/smtp-service.mjs'), true);
+  assert.equal(isEntryPoint(url, '/var/www/dra/scripts/smtp-service.mjs', undefined), true);
+  assert.equal(isEntryPoint(url, launcher, undefined), false);
 });
