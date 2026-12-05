@@ -35,10 +35,10 @@ function Contacto() {
         <div className="mx-auto max-w-4xl px-5 py-14">
           <div className="mb-8 text-center">
             <h2 id="appointment-request-title" className="text-3xl md:text-4xl">
-              ¿necesitas más información?
+              ¿Necesitas más información?
             </h2>
             <p className="mx-auto mt-3 max-w-2xl text-muted-foreground">
-              comparte tus datos y preferencias y nos comunicaremos contigo
+              Comparte tus datos y preferencias y nos comunicaremos contigo
             </p>
           </div>
           <AppointmentRequestForm />
